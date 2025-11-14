@@ -5,3 +5,11 @@ models/landscaping/bigquery_credentials.dat
 models/landscaping/models/
 .ipynb_checkpoints/
 __pycache__/
+
+# Patent Agent Generator API Keys
+.env
+patent_agent_generator/.env
+patent_agent_generator/output/*
+*.pyc
+__pycache__/
+*.log
